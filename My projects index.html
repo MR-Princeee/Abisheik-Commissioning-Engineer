@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abisheik Marimuthu • Mechanical & Commissioning Engineer Portfolio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root {
+  --bg-primary: #080b10;
+  --bg-surface: rgba(20, 27, 41, 0.75);
+  --accent: #00f2fe; 
+  --accent-glow: rgba(0, 242, 254, 0.3);
+  --text-main: #f5f6f8;
+  --text-muted: #8f9cae;
+  --border-color: rgba(255, 255, 255, 0.08);
+}
+body { margin: 0; font-family: 'Segoe UI', Roboto, sans-serif; background: var(--bg-primary); color: var(--text-main); scroll-behavior: smooth; overflow-x: hidden; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: #1a2333; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+nav { position: fixed; top: 0; width: 100%; box-sizing: border-box; background: rgba(8, 11, 16, 0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; z-index: 1000; border-bottom: 1px solid var(--border-color); }
+.logo { font-size: 1.1rem; letter-spacing: 2px; color: #fff; }
+.logo span { color: var(--accent); text-shadow: 0 0 10px var(--accent-glow); }
+nav .nav-links a { color: var(--text-muted); margin-left: 24px; text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: 0.3s; }
+nav .nav-links a:hover { color: var(--accent); text-shadow: 0 0 8px var(--accent-glow); }
+section { padding: 100px 40px 40px 40px; max-width: 1100px; margin: 0 auto; }
+.hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 20px; position: relative; }
+.hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: linear-gradient(rgba(0, 242, 254, 0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 242, 254, 0.02) 1px, transparent 1px); background-size: 40px 40px; z-index: -1; }
+.hero h1 { font-size: 3.8rem; margin-bottom: 10px; font-weight: 800; letter-spacing: -1px; background: linear-gradient(135deg, #fff 30%, var(--accent) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero h2 { font-size: 1.5rem; color: var(--accent); margin-top: 0; font-weight: 400; letter-spacing: 3px; text-transform: uppercase; }
+.hero p { color: var(--text-muted); max-width: 750px; font-size: 1.1rem; line-height: 1.6; margin-bottom: 35px; }
+.btn { display: inline-block; padding: 12px 30px; border: 1px solid var(--accent); color: var(--accent); text-decoration: none; border-radius: 30px; font-weight: 600; font-size: 0.85rem; letter-spacing: 1px; transition: 0.4s; box-shadow: 0 0 15px var(--accent-glow); cursor: pointer; }
+.btn:hover { background: var(--accent); color: #000; box-shadow: 0 0 25px var(--accent); transform: translateY(-2px); }
+.kpi-section { padding: 40px 20px; background: rgba(20, 27, 41, 0.4); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; text-align: center; }
+.kpi-num { font-size: 2.5rem; font-weight: 800; color: var(--accent); text-shadow: 0 0 10px var(--accent-glow); }
+.kpi-num.white { color: #fff; text-shadow: none; }
+.kpi-label { font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-top: 5px; }
+.title { font-size: 1.8rem; font-weight: 700; margin-bottom: 40px; position: relative; display: inline-block; text-transform: uppercase; letter-spacing: 1px; }
+.title::after { content: ''; position: absolute; bottom: -8px; left: 0; width: 50px; height: 3px; background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+.card { background: var(--bg-surface); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); padding: 30px; border-radius: 14px; border: 1px solid var(--border-color); transition: all 0.3s ease; }
+.card:hover { border-color: rgba(0, 242, 254, 0.3); box-shadow: 0 10px 30px rgba(0, 242, 254, 0.04); }
+.grid-2 { display: grid; grid-template-columns: 2fr 1fr; gap: 25px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+.grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+@media(max-width: 850px) { .grid-2 { grid-template-columns: 1fr; } nav { padding: 15px 20px; } .hero h1 { font-size: 2.5rem; } }
+.badge-container { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+.badge { background: rgba(255, 255, 255, 0.03); border: 1px solid var(--border-color); padding: 6px 12px; border-radius: 6px; font-size: 0.8rem; color: #d1d5db; }
+.badge i { color: var(--accent); margin-right: 5px; }
+.timeline { display: flex; flex-direction: column; gap: 25px; }
+.timeline-item { display: grid; grid-template-columns: 180px 1fr; gap: 20px; }
+@media(max-width: 768px) { .timeline-item { grid-template-columns: 1fr; gap: 5px; } .time-frame { color: var(--accent) !important; } }
+.time-frame { color: var(--text-muted); font-weight: 600; font-size: 0.9rem; padding-top: 3px; }
+.job-title { font-size: 1.25rem; font-weight: 700; margin-bottom: 4px; }
+.company { color: var(--accent); font-weight: 500; font-size: 0.95rem; margin-bottom: 12px; }
+.experience-list { margin: 0; padding-left: 20px; color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; }
+.experience-list li { margin-bottom: 6px; }
+.award-tag { background: rgba(212, 175, 55, 0.1); border: 1px solid #d4af37; color: #d4af37; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 6px; font-size: 0.85rem; margin-top: 10px; font-weight: 600; }
+
+/* --- SEARCH WIDGET STYLING --- */
+.portfolio-search-container { position: relative; width: 100%; max-width: 400px; margin-bottom: 30px; }
+.portfolio-search-container i { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 0.95rem; }
+.portfolio-search-input { width: 100%; box-sizing: border-box; background: rgba(20, 27, 41, 0.6); border: 1px solid var(--border-color); padding: 12px 16px 12px 42px; border-radius: 30px; color: #fff; font-size: 0.9rem; outline: none; transition: all 0.3s ease; }
+.portfolio-search-input:focus { border-color: var(--accent); box-shadow: 0 0 15px var(--accent-glow); background: rgba(20, 27, 41, 0.9); }
+
+.filter-controls { display: flex; gap: 12px; margin-bottom: 25px; flex-wrap: wrap; }
+.filter-btn { background: rgba(255,255,255,0.03); color: var(--text-muted); border: 1px solid var(--border-color); padding: 10px 22px; font-size: 0.85rem; font-weight: 600; border-radius: 30px; cursor: pointer; transition: all 0.25s ease; }
+.filter-btn:hover { border-color: var(--accent); color: #fff; }
+.filter-btn.active { background: var(--accent); color: #000; border-color: var(--accent); box-shadow: 0 0 15px var(--accent-glow); }
+.project-card { overflow: hidden; display: flex; flex-direction: column; padding: 0; }
+.project-card.hide { display: none; }
+.project-card.show { display: flex; animation: fxIn 0.4s ease-in-out forwards; }
+@keyframes fxIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+.img-container { overflow: hidden; height: 170px; background: #111a28; position: relative; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--border-color); }
+.project-svg { width: 50px; height: 50px; opacity: 0.8; transition: 0.4s ease; }
+.project-card:hover .project-svg { transform: scale(1.1) rotate(4deg); opacity: 1; }
+.project-content { padding: 25px; flex-grow: 1; display: flex; flex-direction: column; }
+.project-content h3 { margin: 0 0 8px 0; font-size: 1.2rem; font-weight: 600; color: #fff; }
+.project-content p { color: var(--text-muted); font-size: 0.85rem; line-height: 1.5; margin: 0 0 20px 0; }
+.tech-spec-table { width: 100%; border-collapse: collapse; margin-top: auto; font-size: 0.8rem; background: rgba(0, 0, 0, 0.2); border-radius: 6px; overflow: hidden; }
+.tech-spec-table td { padding: 8px 12px; border-bottom: 1px solid rgba(48, 54, 61, 0.4); }
+.tech-spec-table tr:last-child td { border-bottom: none; }
+.tech-label { color: var(--text-muted); font-weight: 500; }
+.tech-value { color: var(--accent); font-family: monospace; text-align: right; }
+.cred-box { margin-bottom: 15px; }
+.cred-label { font-size: 0.75rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; }
+.cred-value { font-size: 0.95rem; color: #fff; font-weight: 500; margin-top: 2px; }
+.contact-item { text-align: center; padding: 25px; }
+.contact-item i { font-size: 1.8rem; color: var(--accent); margin-bottom: 12px; text-shadow: 0 0 10px var(--accent-glow); }
+.contact-item div { font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; }
+.contact-item a { color: var(--text-main); text-decoration: none; font-weight: 600; display: block; margin-top: 6px; transition: 0.2s; word-break: break-all; }
+.contact-item a:hover { color: var(--accent); }
+footer { text-align: center; padding: 40px; color: var(--text-muted); font-size: 0.85rem; border-top: 1px solid var(--border-color); background: #05070a; }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo"><b>ABISHEIK MARIMUTHU</b><span>.</span></div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+<section class="hero" id="home">
+  <h2>Mechanical & Commissioning Engineer</h2>
+  <h1>6+ Years of Proven Field Expertise</h1>
+  <p>Specializing in full-scale testing, installation verification, and optimization of boiler plants, complex hot water distribution networks, heat pumps, and SCADA monitoring architectures across the UAE & India.</p>
+  <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+    <a href="#projects" class="btn">EXPLORE EXPERTISE <i class="fa-solid fa-chevron-right" style="margin-left:8px; font-size:0.75rem;"></i></a>
+    <a href="https://drive.google.com/file/d/1_gibxSa-FdYYINJhI-Zc2_RSlCKh5o3e/view?usp=drive_link" target="_blank" class="btn" style="background: transparent; color: #fff; border-color: rgba(255,255,255,0.2); box-shadow: none;">
+      VIEW MY CV <i class="fa-solid fa-arrow-up-right-from-square" style="margin-left:8px; font-size:0.75rem;"></i>
+    </a>
+  </div>
+</section>
+<div class="kpi-section">
+  <div class="kpi-grid">
+    <div><div class="kpi-num">6+</div><div class="kpi-label">Years Field Experience</div></div>
+    <div><div class="kpi-num white">15+</div><div class="kpi-label">Major Assets Commissioned</div></div>
+    <div><div class="kpi-num">100%</div><div class="kpi-label">SCADA & Safety Compliance</div></div>
+    <div><div class="kpi-num white">4x</div><div class="kpi-label">Employee of the Year</div></div>
+  </div>
+</div>
+<section id="about">
+  <div class="grid-2">
+    <div class="card">
+      <div class="title" style="margin-bottom:25px;">Professional Profile</div>
+      <p style="line-height:1.7; color:#e2e8f0; margin:0;">Results-driven Mechanical and Commissioning Engineer with over 6 years of technical deployment experience, including structural years executing high-profile utility initiatives in the UAE. Adept at handling deep system diagnostics, hydraulic balancing, flushing, and preventative maintenance for massive residential infrastructures.</p>
+      <h4 style="margin:25px 0 10px 0; color:var(--accent);">Core Competencies</h4>
+      <div class="badge-container">
+        <div class="badge"><i class="fa-solid fa-circle-check"></i> Boiler Plant Commissioning</div>
+        <div class="badge"><i class="fa-solid fa-circle-check"></i> Hot Water Supply Systems</div>
+        <div class="badge"><i class="fa-solid fa-circle-check"></i> Heat Pump Systems</div>
+        <div class="badge"><i class="fa-solid fa-circle-check"></i> Thermosyphon Systems</div>
+        <div class="badge"><i class="fa-solid fa-circle-check"></i> P&ID Interpretation</div>
+        <div class="badge"><i class="fa-solid fa-circle-check"></i> SCADA Monitoring</div>
+        <div class="badge"><i class="fa-solid fa-circle-check"></i> Hydraulic Balancing</div>
+      </div>
+    </div>
+    <div class="card" style="display: flex; flex-direction: column; justify-content: space-between;">
+      <div>
+        <div class="title" style="margin-bottom:25px;">Technical Specs</div>
+        <div class="cred-box"><div class="cred-label">Software Toolsets</div><div class="cred-value" style="color:var(--accent);">AutoCAD • SolidWorks • MS Office</div></div>
+        <div class="cred-box"><div class="cred-label">Driving License</div><div class="cred-value">No. 1340679 (Manual & Automatic)</div></div>
+        <div class="cred-box"><div class="cred-label">Languages</div><div class="cred-value">English, Tamil, Hindi</div></div>
+        <div class="cred-box"><div class="cred-label">Passport Validity</div><div class="cred-value">T369172 (Exp: Oct 2029)</div></div>
+      </div>
+      <div style="border-top:1px solid var(--border-color); padding-top:15px; margin-top:15px;">
+        <div class="cred-label">Education</div>
+        <div class="cred-value" style="font-size:0.9rem;">B.E. Mechanical Engineering</div>
+        <div style="font-size:0.8rem; color:var(--text-muted);">Anna University — Chennai, India</div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="experience">
+  <div class="title">Work History</div>
+  <div class="timeline">
+    <div class="card timeline-item">
+      <div class="time-frame">Sep 2025 — Present</div>
+      <div>
+        <div class="job-title">Commissioning Engineer</div>
+        <div class="company">Dutch Digital Distributors — Dubai, UAE</div>
+        <ul class="experience-list">
+          <li>Executed precise commissioning for large-scale boiler plants, commercial heat pumps, thermosyphon loops, and circulation networks.</li>
+          <li>Managed thorough multi-phase installations, structural pipeline flushing, strategic pressure testing, air venting, and full dynamic hydraulic balancing.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card timeline-item">
+      <div class="time-frame">Nov 2021 — Aug 2025</div>
+      <div>
+        <div class="job-title">Mechanical & Operations Engineer</div>
+        <div class="company">Cleanco Waste Treatment LLC — Tadweer Project, Abu Dhabi, UAE</div>
+        <ul class="experience-list">
+          <li>Supervised extensive mechanical heavy plant maintenance and structural process operations utilizing automated real-time SCADA tracking controls.</li>
+        </ul>
+        <div class="award-tag"><i class="fa-solid fa-trophy"></i> Employee of the Year (2022, 2023, 2024, 2025)</div>
+      </div>
+    </div>
+    <div class="card timeline-item">
+      <div class="time-frame">Dec 2019 — Jul 2021</div>
+      <div>
+        <div class="job-title">Project Site Engineer (Mechanical)</div>
+        <div class="company">Allied Furnaces Pvt. Ltd. — India</div>
+        <ul class="experience-list">
+          <li>Supervised rigorous field deployments for industrial heavy furnaces, ensuring complete conformity to complex engineering P&ID drawings.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="projects">
+  <div class="title">Project Portfolio & Commissioned Assets</div>
+  
+  <!-- Live Search Box Widget -->
+  <div class="portfolio-search-container">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" id="portfolioSearch" class="portfolio-search-input" placeholder="Search systems, outputs, flows, locations...">
+  </div>
+
+  <div class="filter-controls">
+    <button class="filter-btn active" data-filter="all">All Systems</button>
+    <button class="filter-btn" data-filter="boilers">Central Boiler Plants</button>
+    <button class="filter-btn" data-filter="pools">Heat Pumps & Pools</button>
+    <button class="filter-btn" data-filter="industrial">Industrial Plant Mods</button>
+  </div>
+  <div class="grid-3">
+    <div class="card project-card show" data-category="boilers">
+      <div class="img-container">
+        <svg class="project-svg" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5"><path d="M12 2c0 0-4 4.5-4 8.5C8 12.8 9.8 15 12 15s4-2.2 4-4.5C16 6.5 12 2 12 2z"/><path d="M12 22c4.4 0 8-3.6 8-8 0-1.8-.6-3.5-1.7-4.9L12 17l-6.3-7.9C4.6 10.5 4 12.2 4 14c0 4.4 3.6 8 8 8z"/></svg>
+      </div>
+      <div class="project-content">
+        <h3>Sobha Crest Grande</h3>
+        <p>Commissioned the central boiler plant supplying domestic hot water.</p>
+        <table class="tech-spec-table">
+          <tr><td class="tech-label">System Output</td><td class="tech-value">1,200 kW Array</td></tr>
+          <tr><td class="tech-label">Design Flow</td><td class="tech-value">14.3 L/s</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="card project-card show" data-category="boilers">
+      <div class="img-container">
+        <svg class="project-svg" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5"><path d="M2 12h20M12 2v20M5 5l14 14M19 5L5 14"/><circle cx="12" cy="12" r="3" fill="#111a28" stroke="var(--accent)"/></svg>
+      </div>
+      <div class="project-content">
+        <h3>Sobha Crest — Dubai</h3>
+        <p>Managed full functional testing, lines balancing, and air venting systems setup.</p>
+        <table class="tech-spec-table">
+          <tr><td class="tech-label">Network Scope</td><td class="tech-value">Multi-Zone Loop</td></tr>
+          <tr><td class="tech-label">Operating Flow</td><td class="tech-value">32.5 m³/h</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="card project-card show" data-category="boilers">
+      <div class="img-container">
+        <svg class="project-svg" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3M12 2v2M12 20v2M2 12h20M20 12h2"/></svg>
+      </div>
+      <div class="project-content">
+        <h3>Sobha CVG — Dubai</h3>
+        <p>Executed structural verification, design specification balancing audits, and system performance evaluations.</p>
+        <table class="tech-spec-table">
+          <tr><td class="tech-label">Asset Checked</td><td class="tech-value">Central Storage</td></tr>
+          <tr><td class="tech-label">Loop Pressure</td><td class="tech-value">6.2 Bar Max</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="card project-card show" data-category="pools">
+      <div class="img-container">
+        <svg class="project-svg" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+      </div>
+      <div class="project-content">
+        <h3>Dubai Water Park</h3>
+        <p>Commissioned massive industrial air/water-source heat pumps alongside gas/oil-fired boilers.</p>
+        <table class="tech-spec-table">
+          <tr><td class="tech-label">Exchanger Capacity</td><td class="tech-value">Plate (350kW)</td></tr>
+          <tr><td class="tech-label">Circulation Volume</td><td class="tech-value">45.0 m³/h</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="card project-card show" data-category="industrial">
+      <div class="img-container">
+        <svg class="project-svg" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5"><path d="M2 20h20M5 17V7l4-2v12M13 17V3l4 2v12M17 17l4-2v2"/></svg>
+      </div>
+      <div class="project-content">
+        <h3>Industrial Plant Modifications</h3>
+        <p>Supported layout verification, heavy machinery adjustments, rotary kiln erections, and waste incinerator enhancements.</p>
+        <table class="tech-spec-table">
+          <tr><td class="tech-label">Dosing Loop</td><td class="tech-value">±0.2 ppm Pres.</td></tr>
+          <tr><td class="tech-label">Telemetry Type</td><td class="tech-value">SCADA / PLC</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact">
+  <div class="title">Get In Touch</div>
+  <div class="grid-4">
+    <div class="card contact-item"><i class="fa-solid fa-envelope"></i><div>Email Address</div><a href="mailto:abisheikmarimuthu111@gmail.com">abisheikmarimuthu111@gmail.com</a></div>
+    <div class="card contact-item"><i class="fa-solid fa-phone"></i><div>Mobile Number</div><a href="tel:+971544718747">+971 544 718747</a></div>
+    <div class="card contact-item"><i class="fa-brands fa-linkedin"></i><div>LinkedIn</div><a href="https://www.linkedin.com/in/abisheik-marimuthu-454273231" target="_blank">View Profile</a></div>
+    <div class="card contact-item"><i class="fa-solid fa-location-dot"></i><div>Work Location</div><a href="#" style="pointer-events: none;">Dubai, UAE</a></div>
+  </div>
+</section>
+<footer>&copy; 2026 Abisheik Marimuthu &bull; Mechanical Commissioning Portfolio &bull; Built to Standard</footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+  const searchInput = document.getElementById('portfolioSearch');
+
+  // Combined function to filter elements by category tab AND search keywords
+  function filterAndSearchProjects() {
+    const activeFilter = document.querySelector('.filter-btn.active').getAttribute('data-filter');
+    const searchKeyword = searchInput.value.toLowerCase().trim();
+
+    projectCards.forEach(card => {
+      const cardCategory = card.getAttribute('data-category');
+      const cardText = card.textContent.toLowerCase();
+
+      const matchesCategory = (activeFilter === 'all' || cardCategory === activeFilter);
+      const matchesSearch = (searchKeyword === '' || cardText.includes(searchKeyword));
+
+      if (matchesCategory && matchesSearch) {
+        card.classList.remove('hide');
+        card.classList.add('show');
+      } else {
+        card.classList.remove('show');
+        card.classList.add('hide');
+      }
+    });
+  }
+
+  // Category Tabs Filter click events
+  filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      filterButtons.forEach(btn => btn.classList.remove('active'));
+      button.classList.add('active');
+      filterAndSearchProjects();
+    });
+  });
+
+  // Real-time Text Search input events
+  searchInput.addEventListener('input', filterAndSearchProjects);
+});
+</script>
+</body>
+</html>
